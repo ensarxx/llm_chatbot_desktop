@@ -1,0 +1,14 @@
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\bin\Debug\net8.0-windows\LLMChatbot.exe
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\bin\Debug\net8.0-windows\LLMChatbot.deps.json
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\bin\Debug\net8.0-windows\LLMChatbot.runtimeconfig.json
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\bin\Debug\net8.0-windows\LLMChatbot.dll
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\bin\Debug\net8.0-windows\LLMChatbot.pdb
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\obj\Debug\net8.0-windows\LLMChatbot.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\obj\Debug\net8.0-windows\LLMChatbot.AssemblyInfoInputs.cache
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\obj\Debug\net8.0-windows\LLMChatbot.AssemblyInfo.cs
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\obj\Debug\net8.0-windows\LLMChatbot.csproj.CoreCompileInputs.cache
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\obj\Debug\net8.0-windows\LLMChatbot.dll
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\obj\Debug\net8.0-windows\refint\LLMChatbot.dll
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\obj\Debug\net8.0-windows\LLMChatbot.pdb
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\obj\Debug\net8.0-windows\LLMChatbot.genruntimeconfig.cache
+C:\Users\Ensar\Desktop\ntp odevler 2025\llm_chatbot_desktop\obj\Debug\net8.0-windows\ref\LLMChatbot.dll
